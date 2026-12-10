@@ -158,6 +158,24 @@ class ElevenLabsCustom(service.ServiceBase):
             model_id = model['model_id']
             model_name = model['name']
             model_short_name = model_name.replace('Eleven ', '').strip()
+            # Resolve model languages once, rather than dropping every voice when a
+            # newly advertised language is not in HyperTTS's language tables yet.
+            audio_languages = []
+            model_languages = model.get('languages')
+            if not isinstance(model_languages, list):
+                logger.warning(f'ElevenLabsCustom: invalid language list for model {model_id}')
+                model_languages = []
+            for language_record in model_languages:
+                language_id = language_record.get('language_id') if isinstance(language_record, dict) else None
+                if not isinstance(language_id, str) or not language_id:
+                    logger.warning(f'ElevenLabsCustom: invalid language record for model {model_id}')
+                    continue
+                try:
+                    audio_languages.append(self.get_audio_language(language_id))
+                except KeyError:
+                    logger.warning(f'ElevenLabsCustom: skipping unrecognized language {language_id!r} for model {model_id}')
+            # An empty list leaves the voice available without claiming a language
+            # we cannot represent. Existing presets still resolve its original ID.
             for voice_entry in voice_data:
                 try:
                     voice_name = voice_entry['name']
@@ -167,13 +185,6 @@ class ElevenLabsCustom(service.ServiceBase):
                         'voice_id': voice_id,
                         'model_id': model_id
                     }
-                    audio_languages = []
-                    for language_record in model['languages']:
-                        logger.debug(f'processing voice: name: {voice_name} id: {voice_id} description: {voice_description} model_id: {model_id} language_record: {language_record}')
-                        language_id = language_record['language_id']
-                        audio_language_enum = self.get_audio_language(language_id)
-                        audio_languages.append(audio_language_enum)
-                    
                     # sometimes gender is not present, default to male
                     gender_str = voice_entry['labels'].get('gender', 'male')
                     gender = GENDER_MAP[gender_str]
