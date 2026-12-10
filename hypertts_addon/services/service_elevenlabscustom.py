@@ -73,6 +73,16 @@ class ElevenLabsCustom(service.ServiceBase):
 
     def __init__(self):
         service.ServiceBase.__init__(self)
+        self._reset_voice_caches()
+
+    def _reset_voice_caches(self):
+        # Replace the caches so an in-flight request for an old configuration
+        # cannot repopulate the current account's inventory or error cooldown.
+        self._voice_cache = cachetools.TTLCache(maxsize=1, ttl=600)
+        self._voice_error_cache = cachetools.TTLCache(maxsize=1, ttl=30)
+
+    def voice_list_is_dynamic(self):
+        return True
 
     def cloudlanguagetools_enabled(self):
         return False
@@ -92,6 +102,7 @@ class ElevenLabsCustom(service.ServiceBase):
 
     def configure(self, config):
         self._config = config
+        self._reset_voice_caches()
         self.api_key = self.get_configuration_value_mandatory(self.CONFIG_API_KEY)
 
     def get_headers(self):
@@ -130,29 +141,78 @@ class ElevenLabsCustom(service.ServiceBase):
             audio_language_enum = languages.AudioLanguage[modified_language_id]
             return audio_language_enum
 
-    @cachetools.cached(cache=cachetools.TTLCache(maxsize=1, ttl=600))
     def voice_list_cached(self):
+        success_cache = self._voice_cache
+        error_cache = self._voice_error_cache
         try:
-            return self._build_voice_list()
+            return success_cache['voices']
+        except KeyError:
+            pass
+        try:
+            cached_error = error_cache['error']
+        except KeyError:
+            cached_error = None
+        if cached_error is not None:
+            raise errors.ServiceVoiceDiscoveryError(self.name, cached_error)
+        try:
+            voices = self._build_voice_list()
         except Exception as e:
-            logger.warning(f'ElevenLabsCustom: failed to build voice list, returning empty list: {e}')
-            return []
+            if success_cache is not self._voice_cache:
+                raise errors.ServiceVoiceDiscoveryError(self.name, 'Configuration changed during discovery. Please try again.') from None
+            # Never include request headers, response bodies or raw exception
+            # strings: these can contain credentials or private account data.
+            if isinstance(e, requests.exceptions.HTTPError):
+                status = e.response.status_code if e.response is not None else None
+                if status in (400, 401, 403):
+                    message = (f'ElevenLabs returned HTTP {status}. Check the API key, '
+                               'Models access and Voices read permissions in Services Configuration, '
+                               'then save the configuration to retry immediately.')
+                else:
+                    message = f'ElevenLabs returned HTTP {status}. Try again in 30 seconds.'
+            elif isinstance(e, requests.exceptions.InvalidHeader):
+                message = 'Check the API key for stray whitespace or newlines in Services Configuration, then save to retry.'
+            elif isinstance(e, requests.exceptions.RequestException):
+                message = 'Could not reach ElevenLabs. Check your connection and try again in 30 seconds.'
+            else:
+                message = 'ElevenLabs returned an unexpected voice discovery response. Try again in 30 seconds.'
+            error = errors.ServiceVoiceDiscoveryError(self.name, message)
+            # A short, separate failure cooldown bounds requests during outages.
+            error_cache['error'] = message
+            logger.warning(str(error))
+            raise error from None
+        if success_cache is not self._voice_cache:
+            raise errors.ServiceVoiceDiscoveryError(self.name, 'Configuration changed during discovery. Please try again.')
+        success_cache['voices'] = voices
+        return voices
 
     def _build_voice_list(self):
-        # get the list of models
+        # Use one configuration snapshot for both endpoints.
+        headers = self.get_headers()
         url = "https://api.elevenlabs.io/v1/models"
-        response = requests.get(url, headers=self.get_headers(), timeout=constants.RequestTimeout)
+        response = requests.get(url, headers=headers, timeout=constants.RequestTimeout)
         response.raise_for_status()
         model_data = response.json()
+        if not isinstance(model_data, list):
+            raise ValueError('Expected a model list')
+        for model in model_data:
+            if (not isinstance(model, dict)
+                    or not isinstance(model.get('can_do_text_to_speech'), bool)):
+                raise ValueError('Invalid model metadata')
+            if model['can_do_text_to_speech'] and (
+                    not isinstance(model.get('model_id'), str) or not model['model_id']
+                    or not isinstance(model.get('name'), str) or not model['name']):
+                raise ValueError('Invalid TTS model identity')
 
         # only retain models which can do text to speech
         model_data = [model for model in model_data if model['can_do_text_to_speech']]
 
         url = "https://api.elevenlabs.io/v1/voices"
-        response = requests.get(url, headers=self.get_headers(), timeout=constants.RequestTimeout)
+        response = requests.get(url, headers=headers, timeout=constants.RequestTimeout)
         response.raise_for_status()
-        voice_data = response.json()['voices']
-
+        voice_response = response.json()
+        if not isinstance(voice_response, dict) or not isinstance(voice_response.get('voices'), list):
+            raise ValueError('Expected a voice list')
+        voice_data = voice_response['voices']
         result = []
         for model in model_data:
             model_id = model['model_id']
@@ -160,6 +220,11 @@ class ElevenLabsCustom(service.ServiceBase):
             model_short_name = model_name.replace('Eleven ', '').strip()
             for voice_entry in voice_data:
                 try:
+                    if (not isinstance(voice_entry, dict)
+                            or not isinstance(voice_entry.get('voice_id'), str) or not voice_entry['voice_id']
+                            or not isinstance(voice_entry.get('name'), str) or not voice_entry['name']
+                            or not isinstance(voice_entry.get('labels'), dict)):
+                        raise ValueError('Invalid voice metadata')
                     voice_name = voice_entry['name']
                     voice_id = voice_entry['voice_id']
                     voice_description = voice_entry.get('description', '')
@@ -187,11 +252,11 @@ class ElevenLabsCustom(service.ServiceBase):
                         options=VOICE_OPTIONS,
                         service_fee=self.service_fee
                     ))
-                except Exception as e:
-                    logger.warning(f'ElevenLabsCustom: error when processing voice {e}: {voice_entry}')
-                    logger.warning(e, exc_info=True)
+                except Exception:
+                    logger.warning(f'ElevenLabsCustom: could not process a voice for model {model_id}')
 
-        # logger.debug(pprint.pformat(result))
+        if model_data and voice_data and not result:
+            raise ValueError('No voice/model combination could be processed')
         return result
 
     def voice_list(self):
