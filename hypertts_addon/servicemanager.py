@@ -8,7 +8,6 @@ import dataclasses
 import typing
 import requests
 import pprint
-import functools
 import time
 
 
@@ -83,6 +82,7 @@ class ServiceManager():
         self.services_directory = services_directory
         self.package_name = package_name
         self.services = {}
+        self._voice_list_cache = {}
         self.cloudlanguagetools_enabled = False
         self.allow_test_services = allow_test_services
         self.cloudlanguagetools = cloudlanguagetools
@@ -94,6 +94,7 @@ class ServiceManager():
         self.extension_load_errors: typing.List[ExtensionLoadError] = []
 
     def configure(self, configuration_model, disable_ssl_verification: bool = False) -> bool:
+        self._voice_list_cache = {}
         # will return true if at least one service is enabled
         return_value = False
         hypertts_pro_mode = configuration_model.hypertts_pro_api_key_set()
@@ -166,6 +167,7 @@ class ServiceManager():
         return module_names
 
     def init_services(self):
+        self._voice_list_cache = {}
         self.import_services()
         self.instantiate_services()
         self.init_extension_services()
@@ -452,6 +454,7 @@ class ServiceManager():
 
     def full_voice_list(self, single_service_name=None) -> typing.List[voice_module.TtsVoice_v3]:
         full_list = []
+        discovery_errors = []
         for service_name, service_instance in self.services.items():
             if single_service_name != None:
                 # we only want voices for a particular service
@@ -459,16 +462,31 @@ class ServiceManager():
                     continue
             logger.debug(f'getting voice list for service {service_name}, enabled: {service_instance.enabled}')
             if service_instance.enabled:
-                voices = self.get_service_voice_list(service_name)
+                try:
+                    voices = self.get_service_voice_list(service_name)
+                except errors.ServiceVoiceDiscoveryError as e:
+                    if single_service_name is not None:
+                        raise
+                    # One unavailable provider must not hide the others. A targeted
+                    # lookup (e.g. a saved preset) still reports the actual cause.
+                    discovery_errors.append(e)
+                    continue
                 logger.debug(f'got {len(voices)} voices from service {service_name}')
                 full_list.extend(voices)
+        if not full_list and discovery_errors:
+            raise discovery_errors[0]
         return full_list
 
-    @functools.lru_cache(maxsize=None)
     def get_service_voice_list(self, service_name: str) -> typing.List[voice_module.TtsVoice_v3]:
         service_instance = self.services[service_name]
-        voices = service_instance.voice_list()
-        return voices
+        if service_instance.voice_list_is_dynamic():
+            return service_instance.voice_list()
+        # Keep local/system voice enumeration inexpensive, but do not pin the
+        # expiry or error state of a live service's own cache.
+        cache = self._voice_list_cache
+        if service_name not in cache:
+            cache[service_name] = service_instance.voice_list()
+        return cache[service_name]
 
 
     def deserialize_voice(self, voice_data) -> voice_module.TtsVoice_v3:
@@ -484,7 +502,6 @@ class ServiceManager():
             raise errors.VoiceNotFound(voice_data)
         return voice_subset[0]
 
-    @functools.lru_cache(maxsize=None)
     def locate_voice(self, voice_id: voice_module.TtsVoiceId_v3) -> voice_module.TtsVoice_v3:
         assert isinstance(voice_id, voice_module.TtsVoiceId_v3), f"Expected voice_id to be TtsVoiceId_v3, got {type(voice_id).__name__}"
         # convert from voice_id to actual voice

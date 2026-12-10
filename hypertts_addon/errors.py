@@ -66,6 +66,11 @@ logger = logging_utils.get_child_logger(__name__)
 class HyperTTSError(Exception):
     pass
 
+class ServiceVoiceDiscoveryError(HyperTTSError):
+    """Voice discovery failed, rather than successfully returning no voices."""
+    def __init__(self, service_name, message):
+        super().__init__(f'{service_name}: could not load voices. {message}')
+
 class CollectionNotOpen(HyperTTSError):
     def __init__(self):
         message = "Anki Collection not open. Please ensure your Anki profile is loaded and that you can access your notes."

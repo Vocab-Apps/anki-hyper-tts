@@ -59,6 +59,13 @@ class ServiceBase(abc.ABC):
     def service_fee(self) -> constants.ServiceFee:
         pass    
 
+    def voice_list_is_dynamic(self):
+        """Live inventories manage their own expiry and configuration invalidation.
+
+        The service manager must not memoize these inventories.
+        """
+        return False
+
     def test_service(self):
         return False
 
