@@ -16,7 +16,7 @@ import anki
 import anki.utils
 
 from . import constants
-from . import languages
+from . import tts_tag_languages
 from . import logging_utils
 logger = logging_utils.get_child_logger(__name__)
 
@@ -34,7 +34,7 @@ class AnkiHyperTTSPlayer(aqt.tts.TTSProcessPlayer):
         # they configure a new TTS tag
         
         voices = []
-        for language_name in languages.get_tts_tag_language_names():
+        for language_name in tts_tag_languages.get_tts_tag_language_names():
             if anki.utils.point_version() == 58: # this regression only concerns Anki 2.1.58
                 voices.append(aqt.tts.TTSVoice(name=constants.TTS_TAG_VOICE, lang=language_name, available=True))
             else:

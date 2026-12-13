@@ -736,6 +736,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Arjun (Generative)',
+            voice_key={'voice_id': 'Arjun', 'engine': 'generative'},
+            options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
+            service='Amazon',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.en_IN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Arlet (Neural)',
             voice_key={'voice_id': 'Arlet', 'engine': 'neural'},
             options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
@@ -957,6 +970,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Carlos (Generative)',
+            voice_key={'voice_id': 'Carlos', 'engine': 'generative'},
+            options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
+            service='Amazon',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.es_US
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Carmen (Standard)',
             voice_key={'voice_id': 'Carmen', 'engine': 'standard'},
             options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
@@ -964,6 +990,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.ro_RO
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Carolina (Generative)',
+            voice_key={'voice_id': 'Carolina', 'engine': 'generative'},
+            options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
+            service='Amazon',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.pt_BR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -1003,6 +1042,19 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.pt_PT
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Curtis (Generative)',
+            voice_key={'voice_id': 'Curtis', 'engine': 'generative'},
+            options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
+            service='Amazon',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.en_AU
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -1373,6 +1425,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Hyunduk (Generative)',
+            voice_key={'voice_id': 'Hyunduk', 'engine': 'generative'},
+            options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
+            service='Amazon',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.ko_KR
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Ida (Neural)',
             voice_key={'voice_id': 'Ida', 'engine': 'neural'},
             options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
@@ -1711,6 +1776,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Kenneth (Generative)',
+            voice_key={'voice_id': 'Kenneth', 'engine': 'generative'},
+            options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
+            service='Amazon',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.en_US
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Kevin (Neural)',
             voice_key={'voice_id': 'Kevin', 'engine': 'neural'},
             options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
@@ -1718,6 +1796,19 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.en_US
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Kiara (Generative)',
+            voice_key={'voice_id': 'Kiara', 'engine': 'generative'},
+            options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
+            service='Amazon',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.en_IN
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -1783,6 +1874,19 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.de_DE
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Leo (Generative)',
+            voice_key={'voice_id': 'Leo', 'engine': 'generative'},
+            options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
+            service='Amazon',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.pt_BR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -2179,6 +2283,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Nate (Generative)',
+            voice_key={'voice_id': 'Nate', 'engine': 'generative'},
+            options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
+            service='Amazon',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.en_US
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Niamh (Generative)',
             voice_key={'voice_id': 'Niamh', 'engine': 'generative'},
             options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
@@ -2368,6 +2485,19 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.nl_NL
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Russell (Generative)',
+            voice_key={'voice_id': 'Russell', 'engine': 'generative'},
+            options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
+            service='Amazon',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.en_AU
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -2621,6 +2751,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Suvi (Generative)',
+            voice_key={'voice_id': 'Suvi', 'engine': 'generative'},
+            options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
+            service='Amazon',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.fi_FI
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Suvi (Neural)',
             voice_key={'voice_id': 'Suvi', 'engine': 'neural'},
             options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
@@ -2693,6 +2836,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.en_US
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Tina (Generative)',
+            voice_key={'voice_id': 'Tina', 'engine': 'generative'},
+            options={'rate': {'type': 'number', 'min': 20, 'max': 200, 'default': 100}, 'pitch': {'type': 'number', 'min': -50, 'max': 50, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_vorbis'], 'default': 'mp3'}},
+            service='Amazon',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.de_DE
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -3102,6 +3258,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Agnieszka Dragon Latest (Neural)',
+            voice_key={'name': 'pl-PL-Agnieszka:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Ahmet (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (tr-TR, AhmetNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -3109,6 +3278,19 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.tr_TR
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Ahmet Dragon Latest (Neural)',
+            voice_key={'name': 'tr-TR-Ahmet:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -3336,6 +3518,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Alina Dragon Latest (Neural)',
+            voice_key={'name': 'ro-RO-Alina:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Alloy Dragon HD Latest (NeuralHD)',
             voice_key={'name': 'en-US-Alloy:DragonHDLatestNeural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
@@ -3486,6 +3681,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.en_US
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Anahit Dragon Latest (Neural)',
+            voice_key={'name': 'hy-AM-Anahit:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -3674,6 +3882,32 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Andrew Dragon HD Omni V2 (NeuralHD)',
+            voice_key={'name': 'en-US-Andrew:DragonHDOmniV2Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Andrew Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'en-US-Andrew:DragonHDV3Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Andrew Dragon Latest (Neural)',
             voice_key={'name': 'en-US-Andrew:DragonLatestNeural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -3694,19 +3928,6 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.es_US, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Andrew Preview Dragon HD Latest (NeuralHD)',
-            voice_key={'name': 'en-US-Andrew-Preview:DragonHDLatestNeural'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
-            service='Azure',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -3739,6 +3960,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Angelo Dragon Latest (Neural)',
+            voice_key={'name': 'fil-PH-Angelo:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Anila (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (sq-AL, AnilaNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -3746,6 +3980,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.sq_AL
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Anne Dragon Latest (Neural)',
+            voice_key={'name': 'fr-BE-Anne:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -3817,6 +4064,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Anu Dragon Latest (Neural)',
+            voice_key={'name': 'et-EE-Anu:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Aoi 碧衣 (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (ja-JP, AoiNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -3824,6 +4084,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.ja_JP
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Arabella Dragon Latest (Neural)',
+            voice_key={'name': 'es-ES-Arabella:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -4090,19 +4363,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Athina Dragon HD Latest (NeuralHD)',
-            voice_key={'name': 'el-GR-Athina:DragonHDLatestNeural'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
-            service='Azure',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Athina Αθηνά (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (el-GR, AthinaNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -4155,6 +4415,32 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Ava Dragon HD Omni V2 (NeuralHD)',
+            voice_key={'name': 'en-us-ava:DragonHDOmniV2Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Ava Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'en-US-Ava:DragonHDV3Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Ava Dragon Latest (Neural)',
             voice_key={'name': 'en-US-Ava:DragonLatestNeural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -4175,19 +4461,6 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.es_US, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Ava Preview Dragon HD Latest (NeuralHD)',
-            voice_key={'name': 'en-US-Ava-Preview:DragonHDLatestNeural'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
-            service='Azure',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -4480,6 +4753,32 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Blessica Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'fil-PH-Blessica:DragonHDV3Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Blessica Dragon Latest (Neural)',
+            voice_key={'name': 'fil-PH-Blessica:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Blue (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (en-US, BlueNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -4664,6 +4963,19 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Brian Dragon HD Omni Latest (NeuralHD)',
             voice_key={'name': 'en-US-Brian:DragonHDOmniLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Brian Dragon HD Omni V2 (NeuralHD)',
+            voice_key={'name': 'en-US-Brian:DragonHDOmniV2Neural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
             service='Azure',
             gender=constants.Gender.Male,
@@ -4961,6 +5273,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Christel Dragon Latest (Neural)',
+            voice_key={'name': 'da-DK-Christel:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Christoph (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (de-DE, ChristophNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -5039,8 +5364,8 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Colin Dragon HD Latest (NeuralHD)',
-            voice_key={'name': 'en-US-Colin:DragonHDLatestNeural'},
+            name='Colin Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'en-US-Colin:DragonHDV3Neural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
             service='Azure',
             gender=constants.Gender.Male,
@@ -5169,8 +5494,8 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Dalia Dragon HD Latest (NeuralHD)',
-            voice_key={'name': 'es-MX-Dalia:DragonHDLatestNeural'},
+            name='Dalia Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'es-MX-Dalia:DragonHDV3Neural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
             service='Azure',
             gender=constants.Gender.Female,
@@ -5391,12 +5716,38 @@ VOICE_LIST = [
 
         voice.TtsVoice_v3(
             name='Dhruv MAI-Voice-2.1 (NeuralHD)',
+            voice_key={'name': 'en-IN-Dhruv:MAI-Voice-2.1'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.en_IN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Dhruv MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'hi-IN-Dhruv:MAI-Voice-2.1'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'disgusted', 'embarrassed', 'excited', 'fearful', 'happy', 'hopeful', 'jealous', 'joyful', 'regretful', 'relieved', 'sad', 'shouting', 'softvoice', 'surprised', 'whispering'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Dhruv MAI-Voice-2.1-Flash (Neural)',
+            voice_key={'name': 'en-IN-Dhruv:MAI-Voice-2.1-Flash'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.en_IN
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -5436,6 +5787,19 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.it_IT
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Dilara Dragon Latest (Neural)',
+            voice_key={'name': 'fa-IR-Dilara:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -5884,6 +6248,45 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Emily Dragon Latest (Neural)',
+            voice_key={'name': 'en-IE-Emily:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Emily MAI-Voice-2.1 (NeuralHD)',
+            voice_key={'name': 'en-GB-Emily:MAI-Voice-2.1'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'angry', 'audiobook', 'confused', 'customer_call_center', 'disgusted', 'educational', 'embarrassed', 'excited', 'fearful', 'happy', 'jealous', 'joyful', 'narrator', 'sad', 'surprised'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Any,
+            audio_languages=[
+                languages.AudioLanguage.en_GB
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Emily MAI-Voice-2.1-Flash (Neural)',
+            voice_key={'name': 'en-GB-Emily:MAI-Voice-2.1-Flash'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'angry', 'audiobook', 'confused', 'customer_call_center', 'disgusted', 'educational', 'embarrassed', 'excited', 'fearful', 'happy', 'jealous', 'joyful', 'narrator', 'sad', 'surprised'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Any,
+            audio_languages=[
+                languages.AudioLanguage.en_GB
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Emma (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (en-US, EmmaNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -5913,6 +6316,19 @@ VOICE_LIST = [
             name='Emma Dragon HD Omni Latest (NeuralHD)',
             voice_key={'name': 'en-us-emma:DragonHDOmniLatestNeural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Emma Dragon Latest (Neural)',
+            voice_key={'name': 'en-CA-Emma:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -6092,6 +6508,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Everita Dragon Latest (Neural)',
+            voice_key={'name': 'lv-LV-Everita:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Ezinne (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (en-NG, EzinneNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -6216,6 +6645,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.nl_NL
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Fenna Dragon Latest (Neural)',
+            voice_key={'name': 'nl-NL-Fenna:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -6378,6 +6820,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Gabrijela Dragon Latest (Neural)',
+            voice_key={'name': 'hr-HR-Gabrijela:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Gadis (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (id-ID, GadisNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -6437,6 +6892,19 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.es_MX
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Ghalib Dragon Latest (Neural)',
+            voice_key={'name': 'ur-PK-Ghalib:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -6508,8 +6976,8 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Giuseppe Dragon HD Latest (NeuralHD)',
-            voice_key={'name': 'it-IT-Giuseppe:DragonHDLatestNeural'},
+            name='Giuseppe Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'it-IT-Giuseppe:DragonHDV3Neural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
             service='Azure',
             gender=constants.Gender.Male,
@@ -6627,7 +7095,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'cs-CZ-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6640,7 +7108,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'da-DK-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6653,7 +7121,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'de-DE-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6666,7 +7134,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'en-US-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6718,7 +7186,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'hi-IN-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'audiobook'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6744,7 +7212,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'id-ID-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6757,7 +7225,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'it-IT-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'audiobook', 'educational'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6770,7 +7238,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'ko-KR-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6783,7 +7251,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'nb-NO-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'educational'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6796,7 +7264,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'nl-NL-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6821,6 +7289,19 @@ VOICE_LIST = [
 
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
+            voice_key={'name': 'pt-BR-Grant:MAI-Voice-2.1'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'educational'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.pt_BR
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'pt-PT-Grant:MAI-Voice-2.1'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
             service='Azure',
@@ -6835,7 +7316,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'ro-RO-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6848,7 +7329,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'ru-RU-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6874,7 +7355,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'th-TH-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6887,7 +7368,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'tr-TR-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6900,7 +7381,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'vi-VN-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6913,7 +7394,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'zh-CN-Grant:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6926,7 +7407,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'cs-CZ-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6939,7 +7420,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'da-DK-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6952,7 +7433,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'de-DE-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -6965,7 +7446,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'en-US-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -7017,7 +7498,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'hi-IN-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'audiobook'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -7043,7 +7524,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'id-ID-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -7056,7 +7537,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'it-IT-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'audiobook', 'educational'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -7069,7 +7550,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'ko-KR-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -7082,7 +7563,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'nb-NO-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'educational'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -7095,7 +7576,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'nl-NL-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -7120,6 +7601,19 @@ VOICE_LIST = [
 
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
+            voice_key={'name': 'pt-BR-Grant:MAI-Voice-2.1-Flash'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'educational'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.pt_BR
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'pt-PT-Grant:MAI-Voice-2.1-Flash'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
             service='Azure',
@@ -7134,7 +7628,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'ro-RO-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -7147,7 +7641,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'ru-RU-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -7173,7 +7667,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'th-TH-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -7186,7 +7680,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'tr-TR-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -7199,7 +7693,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'vi-VN-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -7212,11 +7706,24 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Grant MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'zh-CN-Grant:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.zh_CN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Gudrun Dragon Latest (Neural)',
+            voice_key={'name': 'is-IS-Gudrun:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -7314,6 +7821,32 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Haena MAI-Voice-2.1 (NeuralHD)',
+            voice_key={'name': 'ko-KR-Haena:MAI-Voice-2.1'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'embarrassed', 'excited', 'happy', 'hopeful', 'joyful', 'regretful', 'relieved', 'sad', 'softvoice', 'surprised'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Haena MAI-Voice-2.1-Flash (Neural)',
+            voice_key={'name': 'ko-KR-Haena:MAI-Voice-2.1-Flash'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'embarrassed', 'excited', 'happy', 'hopeful', 'joyful', 'regretful', 'relieved', 'sad', 'softvoice', 'surprised'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Hamdan حمدان (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (ar-AE, HamdanNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -7327,6 +7860,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Hamed Dragon Latest (Neural)',
+            voice_key={'name': 'ar-SA-Hamed:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Hamed حامد (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (ar-SA, HamedNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -7334,32 +7880,6 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.ar_SA
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Hana MAI-Voice-2.1 (NeuralHD)',
-            voice_key={'name': 'ko-KR-Hana:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'embarrassed', 'excited', 'happy', 'hopeful', 'joyful', 'regretful', 'relieved', 'sad', 'softvoice', 'surprised'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
-            service='Azure',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Hana MAI-Voice-2.1-Flash (Neural)',
-            voice_key={'name': 'ko-KR-Hana:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'embarrassed', 'excited', 'happy', 'hopeful', 'joyful', 'regretful', 'relieved', 'sad', 'softvoice', 'surprised'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
-            service='Azure',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -7394,7 +7914,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'cs-CZ-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7407,7 +7927,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'da-DK-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7420,7 +7940,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'de-DE-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7433,7 +7953,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'en-US-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'embarrassed', 'excited', 'happy', 'hopeful', 'joyful', 'regretful', 'relieved', 'sad', 'shouting', 'softvoice', 'whispering'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'angry', 'audiobook', 'confused', 'customer_call_center', 'determined', 'educational', 'embarrassed', 'excited', 'happy', 'hopeful', 'joyful', 'narrator', 'regretful', 'relieved', 'sad', 'shouting', 'softvoice', 'whispering'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7446,7 +7966,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'es-MX-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7459,7 +7979,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'fi-FI-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7472,7 +7992,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'fr-FR-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7485,7 +8005,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'hi-IN-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7498,7 +8018,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'hu-HU-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7524,7 +8044,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'it-IT-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7537,7 +8057,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'ko-KR-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7550,7 +8070,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'nb-NO-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7563,7 +8083,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'nl-NL-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7576,11 +8096,24 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'pl-PL-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.pl_PL
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Harper MAI-Voice-2.1 (NeuralHD)',
+            voice_key={'name': 'pt-BR-Harper:MAI-Voice-2.1'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'audiobook', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.pt_BR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -7602,7 +8135,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'ro-RO-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'audiobook'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7615,7 +8148,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'ru-RU-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'audiobook', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7628,7 +8161,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'sv-SE-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7641,7 +8174,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'th-TH-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7654,7 +8187,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'tr-TR-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7667,7 +8200,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'vi-VN-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'audiobook'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7680,7 +8213,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'zh-CN-Harper:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7693,7 +8226,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'cs-CZ-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7706,7 +8239,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'da-DK-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7719,7 +8252,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'de-DE-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7732,7 +8265,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'en-US-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'embarrassed', 'excited', 'happy', 'hopeful', 'joyful', 'regretful', 'relieved', 'sad', 'shouting', 'softvoice', 'whispering'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'angry', 'audiobook', 'confused', 'customer_call_center', 'determined', 'educational', 'embarrassed', 'excited', 'happy', 'hopeful', 'joyful', 'narrator', 'regretful', 'relieved', 'sad', 'shouting', 'softvoice', 'whispering'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7745,7 +8278,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'es-MX-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7758,7 +8291,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'fi-FI-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7771,7 +8304,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'fr-FR-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7784,7 +8317,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'hi-IN-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7797,7 +8330,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'hu-HU-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7823,7 +8356,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'it-IT-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'customer_call_center', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7836,7 +8369,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'ko-KR-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7849,7 +8382,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'nb-NO-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7862,7 +8395,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'nl-NL-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7875,11 +8408,24 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'pl-PL-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.pl_PL
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Harper MAI-Voice-2.1-Flash (Neural)',
+            voice_key={'name': 'pt-BR-Harper:MAI-Voice-2.1-Flash'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'audiobook', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.pt_BR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -7901,7 +8447,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'ro-RO-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'audiobook'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7914,7 +8460,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'ru-RU-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'audiobook', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7927,7 +8473,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'sv-SE-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7940,7 +8486,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'th-TH-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7953,7 +8499,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'tr-TR-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7966,7 +8512,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'vi-VN-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'audiobook'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7979,7 +8525,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Harper MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'zh-CN-Harper:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -7997,6 +8543,32 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.fi_FI
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Harry MAI-Voice-2.1 (NeuralHD)',
+            voice_key={'name': 'en-GB-Harry:MAI-Voice-2.1'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'angry', 'audiobook', 'customer_call_center', 'disgusted', 'educational', 'fearful', 'joyful', 'narrator', 'sad', 'surprised'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Any,
+            audio_languages=[
+                languages.AudioLanguage.en_GB
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Harry MAI-Voice-2.1-Flash (Neural)',
+            voice_key={'name': 'en-GB-Harry:MAI-Voice-2.1-Flash'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'angry', 'audiobook', 'customer_call_center', 'disgusted', 'educational', 'fearful', 'joyful', 'narrator', 'sad', 'surprised'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Any,
+            audio_languages=[
+                languages.AudioLanguage.en_GB
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -8055,6 +8627,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Hila Dragon Latest (Neural)',
+            voice_key={'name': 'he-IL-Hila:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Hila הילה (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (he-IL, HilaNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -8094,6 +8679,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='HiuMaan Dragon HD Omni V2 (NeuralHD)',
+            voice_key={'name': 'zh-hk-hiumaan:DragonHDOmniV2Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.zh_HK
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='HiuMaan 曉曼 (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (zh-HK, HiuMaanNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -8101,6 +8699,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.zh_HK
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='HoaiMy Dragon Latest (Neural)',
+            voice_key={'name': 'vi-VN-HoaiMy:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -8120,6 +8731,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Hoda Dragon Latest (Neural)',
+            voice_key={'name': 'ar-EG-Hoda:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Hollie (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (en-GB, HollieNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -8127,6 +8751,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.en_GB
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='HsiaoChen Dragon Latest (Neural)',
+            voice_key={'name': 'zh-TW-HsiaoChen:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -8289,6 +8926,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Ingrid Dragon Latest (Neural)',
+            voice_key={'name': 'de-AT-Ingrid:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Ioana MAI-Voice-2 (NeuralHD)',
             voice_key={'name': 'ro-RO-Ioana:MAI-Voice-2'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
@@ -8445,6 +9095,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Isabella Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'it-IT-Isabella:DragonHDV3Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Isabella Dragon Latest (Neural)',
             voice_key={'name': 'it-IT-Isabella:DragonLatestNeural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -8484,6 +9147,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Iselin Dragon Latest (Neural)',
+            voice_key={'name': 'nb-NO-Iselin:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Isidora Multilingual (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (es-ES, IsidoraMultilingualNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -8512,6 +9188,32 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Isla MAI-Voice-2-Flash (Neural)',
             voice_key={'name': 'en-AU-Isla:MAI-Voice-2-Flash'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'disgusted', 'embarrassed', 'excited', 'fearful', 'happy', 'hopeful', 'jealous', 'joyful', 'regretful', 'relieved', 'sad', 'shouting', 'softvoice', 'surprised', 'whispering'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Isla MAI-Voice-2.1 (NeuralHD)',
+            voice_key={'name': 'en-AU-Isla:MAI-Voice-2.1'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'disgusted', 'embarrassed', 'excited', 'fearful', 'happy', 'hopeful', 'jealous', 'joyful', 'regretful', 'relieved', 'sad', 'shouting', 'softvoice', 'surprised', 'whispering'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Isla MAI-Voice-2.1-Flash (Neural)',
+            voice_key={'name': 'en-AU-Isla:MAI-Voice-2.1-Flash'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'disgusted', 'embarrassed', 'excited', 'fearful', 'happy', 'hopeful', 'jealous', 'joyful', 'regretful', 'relieved', 'sad', 'shouting', 'softvoice', 'surprised', 'whispering'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
@@ -8770,6 +9472,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Jenny Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'en-US-Jenny:DragonHDV3Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Jenny Multilingual (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (en-US, JennyMultilingualNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -8861,6 +9576,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Joana Dragon Latest (Neural)',
+            voice_key={'name': 'ca-ES-Joana:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Joanne (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (en-AU, JoanneNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -8900,8 +9628,8 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Jorge Dragon HD Latest (NeuralHD)',
-            voice_key={'name': 'es-MX-Jorge:DragonHDLatestNeural'},
+            name='Jorge Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'es-MX-Jorge:DragonHDV3Neural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
             service='Azure',
             gender=constants.Gender.Male,
@@ -9050,6 +9778,19 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.en_US
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Kalina Dragon Latest (Neural)',
+            voice_key={'name': 'bg-BG-Kalina:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -9563,6 +10304,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Larasati Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'id-ID-Larasati:DragonHDV3Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Larissa (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (es-MX, LarissaNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -9628,6 +10382,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Leah Dragon Latest (Neural)',
+            voice_key={'name': 'en-ZA-Leah:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.en_ZA, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Leila (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (pt-BR, LeilaNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -9648,6 +10415,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.de_CH
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Leni Dragon Latest (Neural)',
+            voice_key={'name': 'de-CH-Leni:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -9904,32 +10684,6 @@ VOICE_LIST = [
             name='Lilla MAI-Voice-2.1-Flash (Neural)',
             voice_key={'name': 'hu-HU-Lilla:MAI-Voice-2.1-Flash'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
-            service='Azure',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Lisa MAI-Voice-2.1 (NeuralHD)',
-            voice_key={'name': 'en-AU-Lisa:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'disgusted', 'embarrassed', 'excited', 'fearful', 'happy', 'hopeful', 'jealous', 'joyful', 'regretful', 'relieved', 'sad', 'shouting', 'softvoice', 'surprised', 'whispering'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
-            service='Azure',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Lisa MAI-Voice-2.1-Flash (Neural)',
-            voice_key={'name': 'en-AU-Lisa:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'disgusted', 'embarrassed', 'excited', 'fearful', 'happy', 'hopeful', 'jealous', 'joyful', 'regretful', 'relieved', 'sad', 'shouting', 'softvoice', 'surprised', 'whispering'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -10239,6 +10993,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Macerio Dragon Latest (Neural)',
+            voice_key={'name': 'pt-PT-Macerio:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Macerio Multilingual (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (pt-BR, MacerioMultilingualNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -10462,6 +11229,19 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Mariela Dragon HD Latest (NeuralHD)',
             voice_key={'name': 'fil-PH-Mariela:DragonHDLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Mariela Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'fil-PH-Mariela:DragonHDV3Neural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
             service='Azure',
             gender=constants.Gender.Female,
@@ -11032,6 +11812,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Nadira Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'ms-MY-Nadira:DragonHDV3Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='NamMinh Nam Minh (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (vi-VN, NamMinhNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -11370,6 +12163,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Noemi Dragon Latest (Neural)',
+            voice_key={'name': 'hu-HU-Noemi:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Noemi Noémi (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (hu-HU, NoemiNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -11591,6 +12397,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Ona Dragon Latest (Neural)',
+            voice_key={'name': 'lt-LT-Ona:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Onyx Turbo Multilingual (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (en-US, OnyxTurboMultilingualNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -11656,8 +12475,8 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Paige Dragon HD Latest (NeuralHD)',
-            voice_key={'name': 'en-US-Paige:DragonHDLatestNeural'},
+            name='Paige Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'en-US-Paige:DragonHDV3Neural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
             service='Azure',
             gender=constants.Gender.Female,
@@ -11715,6 +12534,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.es_VE
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Pattara Dragon Latest (Neural)',
+            voice_key={'name': 'th-TH-Pattara:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -11786,6 +12618,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='PerlaCourante Dragon Latest (Neural)',
+            voice_key={'name': 'zh-HK-PerlaCourante:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Pernille (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (nb-NO, PernilleNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -11799,6 +12644,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Pernille Dragon Latest (Neural)',
+            voice_key={'name': 'nb-NO-Pernille:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Petra (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (sl-SI, PetraNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -11806,6 +12664,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.sl_SI
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Petra Dragon Latest (Neural)',
+            voice_key={'name': 'sl-SI-Petra:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -11929,6 +12800,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Premwadee Dragon Latest (Neural)',
+            voice_key={'name': 'th-TH-Premwadee:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Premwadee เปรมวดี (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (th-TH, PremwadeeNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -11969,12 +12853,38 @@ VOICE_LIST = [
 
         voice.TtsVoice_v3(
             name='Priya MAI-Voice-2.1 (NeuralHD)',
+            voice_key={'name': 'en-IN-Priya:MAI-Voice-2.1'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.en_IN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Priya MAI-Voice-2.1 (NeuralHD)',
             voice_key={'name': 'hi-IN-Priya:MAI-Voice-2.1'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'determined', 'disgusted', 'embarrassed', 'excited', 'fearful', 'happy', 'hopeful', 'jealous', 'joyful', 'regretful', 'relieved', 'sad', 'shouting', 'softvoice', 'surprised', 'whispering'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Priya MAI-Voice-2.1-Flash (Neural)',
+            voice_key={'name': 'en-IN-Priya:MAI-Voice-2.1-Flash'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.en_IN
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -12189,19 +13099,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Rashid Dragon HD Latest (NeuralHD)',
-            voice_key={'name': 'ar-AE-Rashid:DragonHDLatestNeural'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
-            service='Azure',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_AE, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Reem ريم (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (ar-TN, ReemNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -12254,6 +13151,32 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Reka MAI-Voice-2.1 (NeuralHD)',
+            voice_key={'name': 'hu-HU-Reka:MAI-Voice-2.1'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Reka MAI-Voice-2.1-Flash (Neural)',
+            voice_key={'name': 'hu-HU-Reka:MAI-Voice-2.1-Flash'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Remy Dragon HD Latest (NeuralHD)',
             voice_key={'name': 'fr-FR-Remy:DragonHDLatestNeural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
@@ -12300,6 +13223,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.es_MX
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Richard Dragon Latest (Neural)',
+            voice_key={'name': 'en-CA-Richard:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -12391,6 +13327,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.en_PH
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Rosa Dragon Latest (Neural)',
+            voice_key={'name': 'en-PH-Rosa:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_PH, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -12566,32 +13515,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Réka MAI-Voice-2.1 (NeuralHD)',
-            voice_key={'name': 'hu-HU-Réka:MAI-Voice-2.1'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
-            service='Azure',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Réka MAI-Voice-2.1-Flash (Neural)',
-            voice_key={'name': 'hu-HU-Réka:MAI-Voice-2.1-Flash'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
-            service='Azure',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Sabela (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (gl-ES, SabelaNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -12612,6 +13535,32 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.ne_NP
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Sage MAI-Voice-2.1 (NeuralHD)',
+            voice_key={'name': 'en-US-Sage:MAI-Voice-2.1'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Any,
+            audio_languages=[
+                languages.AudioLanguage.en_US
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Sage MAI-Voice-2.1-Flash (Neural)',
+            voice_key={'name': 'en-US-Sage:MAI-Voice-2.1-Flash'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'agent', 'audiobook', 'customer_call_center', 'educational', 'narrator'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Any,
+            audio_languages=[
+                languages.AudioLanguage.en_US
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -12774,6 +13723,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Sapna Dragon Latest (Neural)',
+            voice_key={'name': 'kn-IN-Sapna:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Sapna ಸಪ್ನಾ (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (kn-IN, SapnaNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -12852,6 +13814,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Seda Dragon Latest (Neural)',
+            voice_key={'name': 'tr-TR-Seda:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Selma (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (fi-FI, SelmaNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -12859,6 +13834,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.fi_FI
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Selma Dragon Latest (Neural)',
+            voice_key={'name': 'fi-FI-Selma:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -12930,6 +13918,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Serena Dragon HD Omni V2 (NeuralHD)',
+            voice_key={'name': 'en-US-Serena:DragonHDOmniV2Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.en_US
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Serena Multilingual (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (en-US, SerenaMultilingualNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'empathetic', 'excited', 'friendly', 'shy', 'serious', 'relieved', 'sad'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
@@ -12937,19 +13938,6 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.es_US, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Serena Preview Dragon HD Latest (NeuralHD)',
-            voice_key={'name': 'en-US-Serena-Preview:DragonHDLatestNeural'},
-            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
-            service='Azure',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -13010,6 +13998,19 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Siennatopaz Dragon HD Omni Latest (NeuralHD)',
             voice_key={'name': 'en-au-siennatopaz:DragonHDOmniLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.en_AU
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Siennatopaz Dragon HD Omni V2 (NeuralHD)',
+            voice_key={'name': 'en-au-siennatopaz:DragonHDOmniV2Neural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
             service='Azure',
             gender=constants.Gender.Female,
@@ -13086,6 +14087,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Sofia Dragon Latest (Neural)',
+            voice_key={'name': 'pt-PT-Sofia:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Sofie (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (sv-SE, SofieNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -13093,6 +14107,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.sv_SE
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Sofie Dragon Latest (Neural)',
+            voice_key={'name': 'sv-SE-Sofie:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -13177,6 +14204,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Sonia Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'en-GB-Sonia:DragonHDV3Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='SoonBok 순복 (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (ko-KR, SoonBokNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -13197,6 +14237,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.sr_RS
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Sophie Dragon Latest (Neural)',
+            voice_key={'name': 'sr-RS-Sophie:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -13521,7 +14574,20 @@ VOICE_LIST = [
             service='Azure',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.en_US
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Tessa Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'en-US-Tessa:DragonHDV3Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -13609,6 +14675,19 @@ VOICE_LIST = [
             name='Thierry Dragon HD Latest (NeuralHD)',
             voice_key={'name': 'fr-CA-Thierry:DragonHDLatestNeural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Thierry Dragon Latest (Neural)',
+            voice_key={'name': 'fr-CA-Thierry:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -13814,6 +14893,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Tyler Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'en-US-Tyler:DragonHDV3Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Ubax (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (so-SO, UbaxNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -13931,6 +15023,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Valluvar Dragon Latest (Neural)',
+            voice_key={'name': 'ta-IN-Valluvar:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Valluvar வள்ளுவர் (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (ta-IN, ValluvarNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -14009,6 +15114,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Viktoria Dragon Latest (Neural)',
+            voice_key={'name': 'sk-SK-Viktoria:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Viktoria Viktória (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (sk-SK, ViktoriaNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -14055,6 +15173,32 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.cs_CZ
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Vlasta Dragon Latest (Neural)',
+            voice_key={'name': 'cs-CZ-Vlasta:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='WanLung Dragon HD Omni V2 (NeuralHD)',
+            voice_key={'name': 'zh-hk-wanlung:DragonHDOmniV2Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.zh_HK
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -14113,6 +15257,32 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Wei MAI-Voice-2.1 (NeuralHD)',
+            voice_key={'name': 'zh-CN-Wei:MAI-Voice-2.1'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'disgusted', 'embarrassed', 'excited', 'fearful', 'happy', 'hopeful', 'jealous', 'joyful', 'regretful', 'sad', 'surprised'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Wei MAI-Voice-2.1-Flash (Neural)',
+            voice_key={'name': 'zh-CN-Wei:MAI-Voice-2.1-Flash'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'angry', 'confused', 'disgusted', 'embarrassed', 'excited', 'fearful', 'happy', 'hopeful', 'jealous', 'joyful', 'regretful', 'sad', 'surprised'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.de_DE, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.fr_FR, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hu_HU, languages.AudioLanguage.it_IT, languages.AudioLanguage.ko_KR, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.zh_CN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Willem (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (af-ZA, WillemNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -14129,6 +15299,19 @@ VOICE_LIST = [
             name='William (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (en-AU, WilliamNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Male,
+            audio_languages=[
+                languages.AudioLanguage.en_AU
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='William Dragon HD Omni V2 (NeuralHD)',
+            voice_key={'name': 'en-au-william:DragonHDOmniV2Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
             service='Azure',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -14193,6 +15376,19 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Xiaochen Dragon HD Latest (NeuralHD)',
             voice_key={'name': 'zh-CN-Xiaochen:DragonHDLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Xiaochen Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'zh-CN-Xiaochen:DragonHDV3Neural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
             service='Azure',
             gender=constants.Gender.Female,
@@ -14412,6 +15608,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Xiaoshuang Dragon Latest (Neural)',
+            voice_key={'name': 'zh-CN-Xiaoshuang:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Xiaoshuang Multilingual 晓双 多语言 (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (zh-CN, XiaoshuangMultilingualNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'style': {'type': 'list', 'values': ['', 'chat'], 'default': ''}, 'styledegree': {'type': 'number', 'min': 0.01, 'max': 2.0, 'default': 1.0}},
@@ -14562,6 +15771,19 @@ VOICE_LIST = [
             gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.zh_CN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Xiaoyou Dragon Latest (Neural)',
+            voice_key={'name': 'zh-CN-Xiaoyou:DragonLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -14752,6 +15974,19 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Yasmin Dragon HD Latest (NeuralHD)',
             voice_key={'name': 'ms-MY-Yasmin:DragonHDLatestNeural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Yasmin Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'ms-MY-Yasmin:DragonHDV3Neural'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
             service='Azure',
             gender=constants.Gender.Female,
@@ -15309,19 +16544,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Ada-Standard (NL)',
-            voice_key={'name': 'Ada-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.nl_NL
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Adam (General American)',
             voice_key={'name': 'Adam'},
             options={},
@@ -15337,19 +16559,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Adam-CereWave (General American)',
             voice_key={'name': 'Adam-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_US
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Adam-Standard (General American)',
-            voice_key={'name': 'Adam-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Male,
@@ -15387,19 +16596,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Alex-Standard (German)',
-            voice_key={'name': 'Alex-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.de_DE
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Amy (RP)',
             voice_key={'name': 'Amy'},
             options={},
@@ -15426,19 +16622,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Amy-Standard (RP)',
-            voice_key={'name': 'Amy-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Ana (Latin American)',
             voice_key={'name': 'Ana'},
             options={},
@@ -15454,19 +16637,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Ana-CereWave (Latin American)',
             voice_key={'name': 'Ana-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.es_US
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Ana-Standard (Latin American)',
-            voice_key={'name': 'Ana-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -15530,19 +16700,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Andrew-Standard (Scottish)',
-            voice_key={'name': 'Andrew-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Andy (General American)',
             voice_key={'name': 'Andy'},
             options={},
@@ -15569,19 +16726,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Andy-Standard (General American)',
-            voice_key={'name': 'Andy-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_US
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Avrora (RU)',
             voice_key={'name': 'Avrora'},
             options={},
@@ -15597,19 +16741,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Avrora-CereWave (RU)',
             voice_key={'name': 'Avrora-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.ru_RU
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Avrora-Standard (RU)',
-            voice_key={'name': 'Avrora-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -15673,19 +16804,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Caitlin-Standard (Irish)',
-            voice_key={'name': 'Caitlin-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_IE
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Carolyn (General American)',
             voice_key={'name': 'Carolyn'},
             options={},
@@ -15701,19 +16819,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Carolyn-CereWave (General American)',
             voice_key={'name': 'Carolyn-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_US
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Carolyn-Standard (General American)',
-            voice_key={'name': 'Carolyn-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -15803,19 +16908,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Ceitidh-Standard (Mid Minch)',
-            voice_key={'name': 'Ceitidh-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.gd_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Claire (Lancashire)',
             voice_key={'name': 'Claire'},
             options={},
@@ -15868,19 +16960,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Clara-Standard (Norwegian Bokmål)',
-            voice_key={'name': 'Clara-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.nb_NO
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Daria (ro)',
             voice_key={'name': 'Daria'},
             options={},
@@ -15896,19 +16975,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Daria-CereWave (ro)',
             voice_key={'name': 'Daria-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.ro_RO
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Daria-Standard (ro)',
-            voice_key={'name': 'Daria-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -15946,19 +17012,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Dario-Standard (IT)',
-            voice_key={'name': 'Dario-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.it_IT
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Demon (RP)',
             voice_key={'name': 'Demon'},
             options={},
@@ -15974,19 +17027,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Demon-CereWave (RP)',
             voice_key={'name': 'Demon-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Demon-Standard (RP)',
-            voice_key={'name': 'Demon-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Male,
@@ -16039,19 +17079,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Egle-CereWave (Lithuanian)',
             voice_key={'name': 'Egle-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.lt_LT
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Egle-Standard (Lithuanian)',
-            voice_key={'name': 'Egle-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -16167,19 +17194,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Florence-Standard (Canadian French)',
-            voice_key={'name': 'Florence-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.fr_CA
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Francesco (IT)',
             voice_key={'name': 'Francesco'},
             options={},
@@ -16221,19 +17235,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Gabriel-CereWave (BR)',
             voice_key={'name': 'Gabriel-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.pt_BR
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Gabriel-Standard (BR)',
-            voice_key={'name': 'Gabriel-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Male,
@@ -16323,19 +17324,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Ghost-Standard (General American)',
-            voice_key={'name': 'Ghost-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_US
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Giles (RP)',
             voice_key={'name': 'Giles'},
             options={},
@@ -16351,19 +17339,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Giles-CereWave (RP)',
             voice_key={'name': 'Giles-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Giles-Standard (RP)',
-            voice_key={'name': 'Giles-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Male,
@@ -16401,19 +17376,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Goblin-Standard (RP)',
-            voice_key={'name': 'Goblin-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Gudrun (German)',
             voice_key={'name': 'Gudrun'},
             options={},
@@ -16429,19 +17391,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Gudrun-CereWave (German)',
             voice_key={'name': 'Gudrun-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.de_DE
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Gudrun-Standard (German)',
-            voice_key={'name': 'Gudrun-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -16479,19 +17428,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Hannah-Standard (General American)',
-            voice_key={'name': 'Hannah-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_US
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Heather (Scottish)',
             voice_key={'name': 'Heather'},
             options={},
@@ -16507,19 +17443,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Heather-CereWave (Scottish)',
             voice_key={'name': 'Heather-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Heather-Standard (Scottish)',
-            voice_key={'name': 'Heather-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -16557,19 +17480,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Hulda-Standard (Norwegian Nynorsk)',
-            voice_key={'name': 'Hulda-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.nb_NO
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Isabella (General American)',
             voice_key={'name': 'Isabella'},
             options={},
@@ -16596,19 +17506,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Isabella-Standard (General American)',
-            voice_key={'name': 'Isabella-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_US
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Jack (RP)',
             voice_key={'name': 'Jack'},
             options={},
@@ -16624,19 +17521,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Jack-CereWave (RP)',
             voice_key={'name': 'Jack-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Jack-Standard (RP)',
-            voice_key={'name': 'Jack-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Male,
@@ -16700,19 +17584,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Jess-Standard (RP)',
-            voice_key={'name': 'Jess-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Jordan (General American)',
             voice_key={'name': 'Jordan'},
             options={},
@@ -16728,19 +17599,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Jordan-CereWave (General American)',
             voice_key={'name': 'Jordan-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_US
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Jordan-Standard (General American)',
-            voice_key={'name': 'Jordan-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Male,
@@ -16778,19 +17636,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Katherine-Standard (General American)',
-            voice_key={'name': 'Katherine-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_US
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Kirsty (Scottish)',
             voice_key={'name': 'Kirsty'},
             options={},
@@ -16806,19 +17651,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Kirsty-CereWave (Scottish)',
             voice_key={'name': 'Kirsty-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Kirsty-Standard (Scottish)',
-            voice_key={'name': 'Kirsty-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -16882,19 +17714,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Laura-Standard (IT)',
-            voice_key={'name': 'Laura-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.it_IT
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Lauren (RP)',
             voice_key={'name': 'Lauren'},
             options={},
@@ -16921,19 +17740,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Lauren-Standard (RP)',
-            voice_key={'name': 'Lauren-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Laurent (Metropolitan French)',
             voice_key={'name': 'Laurent'},
             options={},
@@ -16949,19 +17755,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Laurent-CereWave (Metropolitan French)',
             voice_key={'name': 'Laurent-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.fr_FR
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Laurent-Standard (Metropolitan French)',
-            voice_key={'name': 'Laurent-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Male,
@@ -17025,19 +17818,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Leopold-Standard (Austrian)',
-            voice_key={'name': 'Leopold-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.de_AT
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Lily (RP)',
             voice_key={'name': 'Lily'},
             options={},
@@ -17079,19 +17859,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Lucia-CereWave (PT)',
             voice_key={'name': 'Lucia-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.pt_PT
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Lucia-Standard (PT)',
-            voice_key={'name': 'Lucia-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -17181,19 +17948,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Mairi-Standard (Scottish)',
-            voice_key={'name': 'Mairi-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Mantas (Lithuanian)',
             voice_key={'name': 'Mantas'},
             options={},
@@ -17209,19 +17963,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Mantas-CereWave (Lithuanian)',
             voice_key={'name': 'Mantas-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.lt_LT
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Mantas-Standard (Lithuanian)',
-            voice_key={'name': 'Mantas-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Male,
@@ -17311,19 +18052,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Megan-Standard (General American)',
-            voice_key={'name': 'Megan-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_US
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Nathan (General American)',
             voice_key={'name': 'Nathan'},
             options={},
@@ -17350,19 +18078,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Nathan-Standard (General American)',
-            voice_key={'name': 'Nathan-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_US
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Nicole (Sexy French)',
             voice_key={'name': 'Nicole'},
             options={},
@@ -17378,19 +18093,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Nicole-CereWave (Sexy French)',
             voice_key={'name': 'Nicole-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Nicole-Standard (Sexy French)',
-            voice_key={'name': 'Nicole-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -17506,19 +18208,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Peig-Standard (Ulster)',
-            voice_key={'name': 'Peig-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.ga_IE
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Pixie (RP)',
             voice_key={'name': 'Pixie'},
             options={},
@@ -17545,19 +18234,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Pixie-Standard (RP)',
-            voice_key={'name': 'Pixie-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Pola (PL)',
             voice_key={'name': 'Pola'},
             options={},
@@ -17573,19 +18249,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Pola-CereWave (PL)',
             voice_key={'name': 'Pola-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.pl_PL
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Pola-Standard (PL)',
-            voice_key={'name': 'Pola-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -17727,19 +18390,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Rita-Standard (Central)',
-            voice_key={'name': 'Rita-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.ca_ES
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Robot (RP)',
             voice_key={'name': 'Robot'},
             options={},
@@ -17760,45 +18410,6 @@ VOICE_LIST = [
             gender=constants.Gender.Male,
             audio_languages=[
                 languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Robot-Standard (RP)',
-            voice_key={'name': 'Robot-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Sam (General American)',
-            voice_key={'name': 'Sam'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_US
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Sam-CereWave (General American)',
-            voice_key={'name': 'Sam-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_US
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -17831,19 +18442,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Sara-Standard (Catalan)',
-            voice_key={'name': 'Sara-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.es_ES
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Sarah (RP)',
             voice_key={'name': 'Sarah'},
             options={},
@@ -17859,19 +18457,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Sarah-CereWave (RP)',
             voice_key={'name': 'Sarah-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Sarah-Standard (RP)',
-            voice_key={'name': 'Sarah-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -17961,19 +18546,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Stuart-Standard (Scottish)',
-            voice_key={'name': 'Stuart-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Sue (RP)',
             voice_key={'name': 'Sue'},
             options={},
@@ -18000,19 +18572,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Sue-Standard (RP)',
-            voice_key={'name': 'Sue-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Suzanne (Metropolitan French)',
             voice_key={'name': 'Suzanne'},
             options={},
@@ -18028,19 +18587,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Suzanne-CereWave (Metropolitan French)',
             voice_key={'name': 'Suzanne-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.fr_FR
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Suzanne-Standard (Metropolitan French)',
-            voice_key={'name': 'Suzanne-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -18130,19 +18676,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='William-Standard (RP)',
-            voice_key={'name': 'William-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.en_GB
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Ylva (Standard Swedish)',
             voice_key={'name': 'Ylva'},
             options={},
@@ -18169,19 +18702,6 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Ylva-Standard (Standard Swedish)',
-            voice_key={'name': 'Ylva-Standard'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.sv_SE
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
             name='Yuki (Tokyo)',
             voice_key={'name': 'Yuki'},
             options={},
@@ -18197,19 +18717,6 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Yuki-CereWave (Tokyo)',
             voice_key={'name': 'Yuki-CereWave'},
-            options={},
-            service='CereProc',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.ja_JP
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Yuki-Standard (Tokyo)',
-            voice_key={'name': 'Yuki-Standard'},
             options={},
             service='CereProc',
             gender=constants.Gender.Female,
@@ -18318,7 +18825,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -18331,7 +18838,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -18435,7 +18942,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -18448,7 +18955,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -18552,7 +19059,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -18565,7 +19072,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -18669,7 +19176,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -18682,7 +19189,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -18786,7 +19293,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -18799,7 +19306,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -18903,7 +19410,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -18916,7 +19423,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19020,7 +19527,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19033,7 +19540,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19137,7 +19644,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19150,7 +19657,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19254,7 +19761,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19267,7 +19774,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19371,7 +19878,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19384,7 +19891,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19488,7 +19995,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19501,7 +20008,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19605,7 +20112,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19618,7 +20125,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19722,7 +20229,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19735,7 +20242,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19839,7 +20346,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19852,7 +20359,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19956,7 +20463,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -19969,7 +20476,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -20073,7 +20580,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -20086,7 +20593,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -20190,7 +20697,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -20203,7 +20710,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -20307,7 +20814,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -20320,7 +20827,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -20424,7 +20931,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -20437,7 +20944,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -20541,7 +21048,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -20554,7 +21061,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Female,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -20658,7 +21165,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -20671,7 +21178,7 @@ VOICE_LIST = [
             service='ElevenLabs',
             gender=constants.Gender.Male,
             audio_languages=[
-                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.be_BY, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.fa_IR, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.sd_PK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA
+                languages.AudioLanguage.ace_ID, languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_XA, languages.AudioLanguage.as_IN, languages.AudioLanguage.ast_ES, languages.AudioLanguage.az_AZ, languages.AudioLanguage.ba_RU, languages.AudioLanguage.ban_ID, languages.AudioLanguage.bci_CI, languages.AudioLanguage.be_BY, languages.AudioLanguage.bew_ID, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bhb_IN, languages.AudioLanguage.bik_PH, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bo_CN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.ceb_PH, languages.AudioLanguage.ckb_IQ, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_DE, languages.AudioLanguage.doi_IN, languages.AudioLanguage.ee_GH, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fan_GQ, languages.AudioLanguage.ff_NG, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gcf_GP, languages.AudioLanguage.gl_ES, languages.AudioLanguage.gu_IN, languages.AudioLanguage.ha_NG, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.ilo_PH, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jam_JM, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kab_DZ, languages.AudioLanguage.kam_KE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.kok_IN, languages.AudioLanguage.ks_IN, languages.AudioLanguage.ky_KG, languages.AudioLanguage.lb_LU, languages.AudioLanguage.lg_UG, languages.AudioLanguage.ln_CD, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.luy_KE, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mak_ID, languages.AudioLanguage.mfe_MU, languages.AudioLanguage.mg_MG, languages.AudioLanguage.mi_NZ, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.mr_IN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_NL, languages.AudioLanguage.ny_MW, languages.AudioLanguage.oc_FR, languages.AudioLanguage.or_IN, languages.AudioLanguage.pa_IN, languages.AudioLanguage.pap_CW, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.rw_RW, languages.AudioLanguage.ryu_JP, languages.AudioLanguage.sas_ID, languages.AudioLanguage.sd_PK, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.sn_ZW, languages.AudioLanguage.so_SO, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.suk_TZ, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_TZ, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.tg_TJ, languages.AudioLanguage.th_TH, languages.AudioLanguage.ti_ET, languages.AudioLanguage.tn_BW, languages.AudioLanguage.tr_TR, languages.AudioLanguage.tt_RU, languages.AudioLanguage.ug_CN, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.wo_SN, languages.AudioLanguage.yo_NG, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zu_ZA, languages.AudioLanguage.zza_TR
             ],
             service_fee=constants.ServiceFee.paid
         )
@@ -26725,7 +27232,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Achernar (Soft)',
             voice_key={'name': 'Achernar'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -26738,7 +27245,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Achird (Friendly)',
             voice_key={'name': 'Achird'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -26751,7 +27258,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Algenib (Gravelly)',
             voice_key={'name': 'Algenib'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -26764,7 +27271,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Algieba (Smooth)',
             voice_key={'name': 'Algieba'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -26777,7 +27284,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Alnilam (Firm)',
             voice_key={'name': 'Alnilam'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -26790,7 +27297,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Aoede (Breezy)',
             voice_key={'name': 'Aoede'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -26803,7 +27310,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Autonoe (Bright)',
             voice_key={'name': 'Autonoe'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -26816,7 +27323,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Callirrhoe (Easy-going)',
             voice_key={'name': 'Callirrhoe'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -26829,7 +27336,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Charon (Informative)',
             voice_key={'name': 'Charon'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -26842,7 +27349,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Despina (Smooth)',
             voice_key={'name': 'Despina'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -26855,7 +27362,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Enceladus (Breathy)',
             voice_key={'name': 'Enceladus'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -26868,7 +27375,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Erinome (Clear)',
             voice_key={'name': 'Erinome'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -26881,7 +27388,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Fenrir (Excitable)',
             voice_key={'name': 'Fenrir'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -26894,7 +27401,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Gacrux (Mature)',
             voice_key={'name': 'Gacrux'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -26907,7 +27414,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Iapetus (Clear)',
             voice_key={'name': 'Iapetus'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -26920,7 +27427,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Kore (Firm)',
             voice_key={'name': 'Kore'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -26933,7 +27440,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Laomedeia (Upbeat)',
             voice_key={'name': 'Laomedeia'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -26946,7 +27453,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Leda (Youthful)',
             voice_key={'name': 'Leda'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -26959,7 +27466,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Orus (Firm)',
             voice_key={'name': 'Orus'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -26972,7 +27479,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Puck (Upbeat)',
             voice_key={'name': 'Puck'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -26985,7 +27492,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Pulcherrima (Forward)',
             voice_key={'name': 'Pulcherrima'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -26998,7 +27505,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Rasalgethi (Informative)',
             voice_key={'name': 'Rasalgethi'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -27011,7 +27518,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Sadachbia (Lively)',
             voice_key={'name': 'Sadachbia'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -27024,7 +27531,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Sadaltager (Knowledgeable)',
             voice_key={'name': 'Sadaltager'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -27037,7 +27544,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Schedar (Even)',
             voice_key={'name': 'Schedar'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -27050,7 +27557,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Sulafat (Warm)',
             voice_key={'name': 'Sulafat'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -27063,7 +27570,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Umbriel (Easy-going)',
             voice_key={'name': 'Umbriel'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -27076,7 +27583,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Vindemiatrix (Gentle)',
             voice_key={'name': 'Vindemiatrix'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -27089,7 +27596,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Zephyr (Bright)',
             voice_key={'name': 'Zephyr'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -27102,7 +27609,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Zubenelgenubi (Casual)',
             voice_key={'name': 'Zubenelgenubi'},
-            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts', 'gemini-2.5-flash-lite-preview-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
+            options={'model': {'type': 'list', 'values': ['gemini-3.8-flash-tts', 'gemini-3.8-flash-lite-tts', 'gemini-3.1-flash-tts-preview', 'gemini-2.5-flash-tts', 'gemini-2.5-pro-tts'], 'default': 'gemini-3.8-flash-tts'}, 'language_code': {'type': 'text', 'default': 'en-US'}, 'prompt': {'type': 'text', 'default': ''}, 'format': {'type': 'list', 'values': ['mp3', 'mp3_hq', 'ogg_opus'], 'default': 'mp3'}},
             service='Gemini',
             gender=constants.Gender.Male,
             audio_languages=[

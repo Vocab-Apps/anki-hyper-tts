@@ -18,11 +18,13 @@ class Language(enum.Enum):
     ba = ("Bashkir")
     ban = ("Balinese")
     bbc = ("Batak Toba")
+    bci = ("Baoulé")
     be = ("Belarusian")
     bem = ("Bemba")
     bew = ("Betawi")
     bh = ("Bihari")
     bho = ("Bhojpuri")
+    bhb = ("Bhili")
     bik = ("Bikol")
     bm = ("Bambara")
     bn = ("Bangla")
@@ -64,6 +66,7 @@ class Language(enum.Enum):
     et = ("Estonian")
     eu = ("Basque")
     fa = ("Persian")
+    fan = ("Fang")
     ff = ("Fulani")
     fi = ("Finnish")
     fil = ("Filipino")
@@ -74,6 +77,7 @@ class Language(enum.Enum):
     fy = ("Frisian")
     ga = ("Irish")
     gaa = ("Ga")
+    gcf = ("Antillean Creole")
     gd = ("Scots Gaelic")
     gl = ("Galician")
     gn = ("Guarani")
@@ -102,8 +106,10 @@ class Language(enum.Enum):
     iu_latn = ("Inuktitut (Latin)")
     iw = ("Hebrew")
     ja = ("Japanese")
+    jam = ("Jamaican Creole")
     jw = ("Javanese")
     ka = ("Georgian")
+    kab = ("Kabyle")
     kam = ("Kamba")
     kk = ("Kazakh")
     km = ("Khmer")
@@ -128,9 +134,11 @@ class Language(enum.Enum):
     lt = ("Lithuanian")
     luo = ("Luo")
     lus = ("Mizo")
+    luy = ("Luhya")
     lv = ("Latvian")
     mai = ("Maithili")
     mak = ("Makassar")
+    mfe = ("Morisyen")
     mg = ("Malagasy")
     mi = ("Maori")
     min = ("Minang")
@@ -175,7 +183,9 @@ class Language(enum.Enum):
     rom = ("Romani")
     ru = ("Russian")
     rw = ("Kinyarwanda")
+    ryu = ("Okinawan")
     sa = ("Sanskrit")
+    sas = ("Sasak")
     scn = ("Sicilian")
     sd = ("Sindhi")
     sg = ("Sango")
@@ -192,6 +202,7 @@ class Language(enum.Enum):
     ss = ("Swati")
     st = ("Sesotho")
     su = ("Sundanese")
+    suk = ("Sukuma")
     sv = ("Swedish")
     sw = ("Swahili")
     szl = ("Silesian")
@@ -227,6 +238,7 @@ class Language(enum.Enum):
     zh_lit = ("Chinese (Literary)")
     zh_tw = ("Chinese (Traditional)")
     zu = ("Zulu")
+    zza = ("Zaza")
 
 
     def __init__(self, lang_name):
@@ -315,14 +327,19 @@ class AudioLanguage(enum.Enum):
     az_AZ = (Language.az, "Azerbaijani (Azerbaijan)")
     ba_RU = (Language.ba, "Bashkir (Russia)")
     ban_ID = (Language.ban, "Balinese (Indonesia)")
+    bci_CI = (Language.bci, "Baoulé (Côte d’Ivoire)")
 
     be_BY = (Language.be, "Belarusian (Belarus)")
     bem_ZM = (Language.bem, "Bemba (Zambia)")
+    bew_ID = (Language.bew, "Betawi (Indonesia)")
     bg_BG = (Language.bg, "Bulgarian (Bulgaria)")
+    bhb_IN = (Language.bhb, "Bhili (India)")
     bho_IN = (Language.bho, "Bhojpuri (India)")
+    bik_PH = (Language.bik, "Bikol (Philippines)")
     bn_BD = (Language.bn, "Bangla (Bangladesh)")
     bn_IN = (Language.bn, "Bengali (India)")
     bn_ANY = (Language.bn, "Bengali (Any Country)")
+    bo_CN = (Language.bo, "Tibetan (China)")
     bs_BA = (Language.bs, "Bosnian (Bosnia and Herzegovina)")
     ca_ES = (Language.ca, "Catalan")
     ceb_PH = (Language.ceb, "Cebuano (Philippines)")
@@ -335,7 +352,9 @@ class AudioLanguage(enum.Enum):
     de_AT = (Language.de, "German (Austria)")
     de_CH = (Language.de, "German (Switzerland)")
     de_DE = (Language.de, "German (Germany)")
+    doi_IN = (Language.doi, "Dogri (India)")
     dz_BT = (Language.dz, "Dzongkha (Bhutan)")
+    ee_GH = (Language.ee, "Ewe (Ghana)")
     el_GR = (Language.el, "Greek")
     en_AU = (Language.en, "English (Australia)")
     en_CA = (Language.en, "English (Canada)")
@@ -381,6 +400,7 @@ class AudioLanguage(enum.Enum):
 
     et_EE = (Language.et, "Estonian (Estonia)")
     eu_ES = (Language.eu, "Basque (Basque Country)")
+    fan_GQ = (Language.fan, "Fang (Equatorial Guinea)")
     ff_NG = (Language.ff, "Fulfulde (Nigeria)")
     fi_FI = (Language.fi, "Finnish")
     fil_PH = (Language.tl, "Filipino (Philippines)")
@@ -389,6 +409,7 @@ class AudioLanguage(enum.Enum):
     fr_CH = (Language.fr, "French (Switzerland)")
     fr_FR = (Language.fr, "French (France)")
     ga_IE = (Language.ga, "Irish (Ireland)")
+    gcf_GP = (Language.gcf, "Antillean Creole (Guadeloupe)")
     gl_ES = (Language.gl, "Galician (Spain)")
     gn_PY = (Language.gn, "Guarani (Paraguay)")
     gd_GB = (Language.gd, "Gaelic (UK)")
@@ -409,8 +430,10 @@ class AudioLanguage(enum.Enum):
     iu_Latn_CA = (Language.iu_latn, "Inuktitut (Latin, Canada)")
     iu_Cans_CA = (Language.iu, "Inuktitut (Syllabics, Canada)")
     ja_JP = (Language.ja, "Japanese")
+    jam_JM = (Language.jam, "Jamaican Creole (Jamaica)")
     jv_ID = (Language.jw, "Javanese (Indonesia)")
     ka_GE = (Language.ka, "Georgian (Georgia)")
+    kab_DZ = (Language.kab, "Kabyle (Algeria)")
     kam_KE = (Language.kam, "Kamba (Kenya)")
     ko_KR = (Language.ko, "Korean")
     kk_KZ = (Language.kk, "Kazakh (Kazakhstan)")
@@ -427,8 +450,11 @@ class AudioLanguage(enum.Enum):
     lt_LT = (Language.lt, "Lithuanian")
     ltg_LV = (Language.ltg, "Latgalian (Latvia)")
     lus_IN = (Language.lus, "Mizo (India)")
+    luy_KE = (Language.luy, "Luhya (Kenya)")
     lv_LV = (Language.lv, "Latvian")
     mai_IN = (Language.mai, "Maithili (India)")
+    mak_ID = (Language.mak, "Makassar (Indonesia)")
+    mfe_MU = (Language.mfe, "Morisyen (Mauritius)")
     mg_MG = (Language.mg, "Malagasy (Madagascar)")
     mi_NZ = (Language.mi, "Maori (New Zealand)")
     min_ID = (Language.min, "Minangkabau (Indonesia)")
@@ -452,6 +478,7 @@ class AudioLanguage(enum.Enum):
     or_IN = (Language.or_, "Oriya (India)")
     pa_IN = (Language.pa, "Punjabi (India)")
     pag_PH = (Language.pag, "Pangasinan (Philippines)")
+    pap_CW = (Language.pap, "Papiamento (Curaçao)")
     pl_PL = (Language.pl, "Polish")
     prs_AF = (Language.prs, "Dari (Afghanistan)")
     ps_AF = (Language.ps, "Pashto (Afghanistan)")
@@ -460,6 +487,8 @@ class AudioLanguage(enum.Enum):
     ro_RO = (Language.ro, "Romanian")
     ru_RU = (Language.ru, "Russian")
     rw_RW = (Language.rw, "Kinyarwanda (Rwanda)")
+    ryu_JP = (Language.ryu, "Okinawan (Japan)")
+    sas_ID = (Language.sas, "Sasak (Indonesia)")
     sd_IN = (Language.sd, "Sindhi (India)")
     sd_PK = (Language.sd, "Sindhi (Pakistan)")
     si_LK = (Language.si, "Sinhala (Sri Lanka)")
@@ -472,6 +501,7 @@ class AudioLanguage(enum.Enum):
     ss_SZ = (Language.ss, "Swati (Eswatini)")
     st_ZA = (Language.st, "Sesotho (South Africa)")
     su_ID = (Language.su, "Sundanese (Indonesia)")
+    suk_TZ = (Language.suk, "Sukuma (Tanzania)")
     sv_SE = (Language.sv, "Swedish")
     sw_KE = (Language.sw, "Swahili (Kenya)")
     sw_TZ = (Language.sw, "Swahili (Tanzania)")
@@ -483,6 +513,7 @@ class AudioLanguage(enum.Enum):
     tg_TJ = (Language.tg, "Tajik (Tajikistan)")
     th_TH = (Language.th, "Thai")
     ti_ET = (Language.ti, "Tigrinya (Ethiopia)")
+    tn_BW = (Language.tn, "Setswana (Botswana)")
     tr_TR = (Language.tr, "Turkish (Turkey)")
     tt_RU = (Language.tt, "Tatar (Russia)")
     ug_CN = (Language.ug, "Uyghur (China)")
@@ -524,6 +555,7 @@ class AudioLanguage(enum.Enum):
 
     fa_IR = (Language.fa, "Persian (Iran)")
     zu_ZA = (Language.zu, "Zulu (South Africa)")
+    zza_TR = (Language.zza, "Zaza (Turkey)")
 
     def __init__(self, lang, audio_lang_name):
         self.lang = lang
@@ -555,14 +587,3 @@ for key, value in language_map_to_audio_language.items():
     if len(value) == 1:
         AudioLanguageDefaults[key] = value[0]
 
-
-# additional language codes accepted in {{tts}} tags, on top of the AudioLanguage names.
-# these are codes which other platforms (AnkiDroid / Android TTS, AnkiMobile) need in order
-# to pick the right voice. HyperTTS ignores the language code when playing a tag (the voice comes
-# from the hypertts_preset), so registering them lets a single tag work on all platforms.
-TTSTagLanguageAliases = [
-    'yue_HK', # Cantonese on Android TTS engines (Google TTS), AudioLanguage uses zh_HK
-]
-
-def get_tts_tag_language_names():
-    return [audio_language.name for audio_language in AudioLanguage] + TTSTagLanguageAliases
