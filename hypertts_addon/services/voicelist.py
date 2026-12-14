@@ -4363,6 +4363,19 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
+            name='Athina Dragon HD V3 (NeuralHD)',
+            voice_key={'name': 'el-GR-Athina:DragonHDV3Neural'},
+            options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}, 'temperature': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_p': {'type': 'number', 'min': 0.3, 'max': 1.0, 'default': 0.7}, 'top_k': {'type': 'number_int', 'min': 1, 'max': 50, 'default': 22}, 'cfg_scale': {'type': 'number', 'min': 1.0, 'max': 2.0, 'default': 1.4}},
+            service='Azure',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.af_ZA, languages.AudioLanguage.am_ET, languages.AudioLanguage.ar_EG, languages.AudioLanguage.ar_SA, languages.AudioLanguage.az_AZ, languages.AudioLanguage.bg_BG, languages.AudioLanguage.bn_BD, languages.AudioLanguage.bn_IN, languages.AudioLanguage.bs_BA, languages.AudioLanguage.ca_ES, languages.AudioLanguage.cs_CZ, languages.AudioLanguage.cy_GB, languages.AudioLanguage.da_DK, languages.AudioLanguage.de_AT, languages.AudioLanguage.de_CH, languages.AudioLanguage.de_DE, languages.AudioLanguage.el_GR, languages.AudioLanguage.en_AU, languages.AudioLanguage.en_CA, languages.AudioLanguage.en_GB, languages.AudioLanguage.en_IE, languages.AudioLanguage.en_IN, languages.AudioLanguage.en_US, languages.AudioLanguage.es_ES, languages.AudioLanguage.es_MX, languages.AudioLanguage.et_EE, languages.AudioLanguage.eu_ES, languages.AudioLanguage.fa_IR, languages.AudioLanguage.fi_FI, languages.AudioLanguage.fil_PH, languages.AudioLanguage.fr_BE, languages.AudioLanguage.fr_CA, languages.AudioLanguage.fr_CH, languages.AudioLanguage.fr_FR, languages.AudioLanguage.ga_IE, languages.AudioLanguage.gl_ES, languages.AudioLanguage.he_IL, languages.AudioLanguage.hi_IN, languages.AudioLanguage.hr_HR, languages.AudioLanguage.hu_HU, languages.AudioLanguage.hy_AM, languages.AudioLanguage.id_ID, languages.AudioLanguage.is_IS, languages.AudioLanguage.it_IT, languages.AudioLanguage.ja_JP, languages.AudioLanguage.jv_ID, languages.AudioLanguage.ka_GE, languages.AudioLanguage.kk_KZ, languages.AudioLanguage.km_KH, languages.AudioLanguage.kn_IN, languages.AudioLanguage.ko_KR, languages.AudioLanguage.lo_LA, languages.AudioLanguage.lt_LT, languages.AudioLanguage.lv_LV, languages.AudioLanguage.mk_MK, languages.AudioLanguage.ml_IN, languages.AudioLanguage.mn_MN, languages.AudioLanguage.ms_MY, languages.AudioLanguage.mt_MT, languages.AudioLanguage.my_MM, languages.AudioLanguage.nb_NO, languages.AudioLanguage.ne_NP, languages.AudioLanguage.nl_BE, languages.AudioLanguage.nl_NL, languages.AudioLanguage.pl_PL, languages.AudioLanguage.ps_AF, languages.AudioLanguage.pt_BR, languages.AudioLanguage.pt_PT, languages.AudioLanguage.ro_RO, languages.AudioLanguage.ru_RU, languages.AudioLanguage.si_LK, languages.AudioLanguage.sk_SK, languages.AudioLanguage.sl_SI, languages.AudioLanguage.so_SO, languages.AudioLanguage.sq_AL, languages.AudioLanguage.sr_RS, languages.AudioLanguage.su_ID, languages.AudioLanguage.sv_SE, languages.AudioLanguage.sw_KE, languages.AudioLanguage.ta_IN, languages.AudioLanguage.te_IN, languages.AudioLanguage.th_TH, languages.AudioLanguage.tr_TR, languages.AudioLanguage.uk_UA, languages.AudioLanguage.ur_PK, languages.AudioLanguage.uz_UZ, languages.AudioLanguage.vi_VN, languages.AudioLanguage.zh_CN, languages.AudioLanguage.zh_HK, languages.AudioLanguage.zh_TW, languages.AudioLanguage.zu_ZA
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
             name='Athina Αθηνά (Neural)',
             voice_key={'name': 'Microsoft Server Speech Text to Speech Voice (el-GR, AthinaNeural)'},
             options={'rate': {'type': 'number', 'min': 0.5, 'max': 3.0, 'default': 1.0}, 'pitch': {'type': 'number', 'min': -100, 'max': 100, 'default': 0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
@@ -27115,7 +27128,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Ban Mai (miền Bắc)',
             voice_key={'voice_id': 'std_banmai'},
-            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'speed': {'type': 'number', 'min': 0.25, 'max': 4.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
             service='FptAi',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -27126,9 +27139,22 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Gia Huy (miền Nam)',
-            voice_key={'voice_id': 'std_giahuy'},
-            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            name='Phuong An (miền Nam)',
+            voice_key={'voice_id': 'fci_phuongan'},
+            options={'speed': {'type': 'number', 'min': 0.25, 'max': 4.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            service='FptAi',
+            gender=constants.Gender.Female,
+            audio_languages=[
+                languages.AudioLanguage.vi_VN
+            ],
+            service_fee=constants.ServiceFee.paid
+        )
+, 
+
+        voice.TtsVoice_v3(
+            name='Quang Anh (miền Bắc)',
+            voice_key={'voice_id': 'std_quanganh'},
+            options={'speed': {'type': 'number', 'min': 0.25, 'max': 4.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
             service='FptAi',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -27139,22 +27165,9 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Ha Tieu Mai (miền Nam)',
-            voice_key={'voice_id': 'std_hatieumai'},
-            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
-            service='FptAi',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.vi_VN
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Huy Phong (miền Bắc)',
-            voice_key={'voice_id': 'std_huyphong'},
-            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            name='Viet Khoa (miền Bắc)',
+            voice_key={'voice_id': 'fci_vietkhoa'},
+            options={'speed': {'type': 'number', 'min': 0.25, 'max': 4.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
             service='FptAi',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -27165,63 +27178,11 @@ VOICE_LIST = [
 , 
 
         voice.TtsVoice_v3(
-            name='Kim Ngan (miền Nam)',
-            voice_key={'voice_id': 'std_kimngan'},
-            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
-            service='FptAi',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.vi_VN
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Le Minh (miền Bắc)',
-            voice_key={'voice_id': 'std_leminh'},
-            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            name='Xuan Toan (miền Nam)',
+            voice_key={'voice_id': 'fci_xuantoan'},
+            options={'speed': {'type': 'number', 'min': 0.25, 'max': 4.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
             service='FptAi',
             gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.vi_VN
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Minh Quan (miền Bắc)',
-            voice_key={'voice_id': 'std_minhquan'},
-            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
-            service='FptAi',
-            gender=constants.Gender.Male,
-            audio_languages=[
-                languages.AudioLanguage.vi_VN
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Ngoc Lam (miền Trung)',
-            voice_key={'voice_id': 'std_ngoclam'},
-            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
-            service='FptAi',
-            gender=constants.Gender.Female,
-            audio_languages=[
-                languages.AudioLanguage.vi_VN
-            ],
-            service_fee=constants.ServiceFee.paid
-        )
-, 
-
-        voice.TtsVoice_v3(
-            name='Thu Minh (miền Bắc)',
-            voice_key={'voice_id': 'std_thuminh'},
-            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
-            service='FptAi',
-            gender=constants.Gender.Female,
             audio_languages=[
                 languages.AudioLanguage.vi_VN
             ],
