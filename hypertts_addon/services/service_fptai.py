@@ -46,7 +46,7 @@ class FptAi(service.ServiceBase):
         
         # Prepare request data
         data = {
-            'model': 'FPT.AI-VITs',
+            'model': 'FPT.TTS-pro',
             'input': source_text,
             'voice': voice.voice_key['voice_id']
         }

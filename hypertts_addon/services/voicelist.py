@@ -27128,7 +27128,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Ban Mai (miền Bắc)',
             voice_key={'voice_id': 'std_banmai'},
-            options={'speed': {'type': 'number', 'min': 0.25, 'max': 4.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
             service='FptAi',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -27141,7 +27141,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Phuong An (miền Nam)',
             voice_key={'voice_id': 'fci_phuongan'},
-            options={'speed': {'type': 'number', 'min': 0.25, 'max': 4.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
             service='FptAi',
             gender=constants.Gender.Female,
             audio_languages=[
@@ -27154,7 +27154,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Quang Anh (miền Bắc)',
             voice_key={'voice_id': 'std_quanganh'},
-            options={'speed': {'type': 'number', 'min': 0.25, 'max': 4.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
             service='FptAi',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -27167,7 +27167,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Viet Khoa (miền Bắc)',
             voice_key={'voice_id': 'fci_vietkhoa'},
-            options={'speed': {'type': 'number', 'min': 0.25, 'max': 4.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
             service='FptAi',
             gender=constants.Gender.Male,
             audio_languages=[
@@ -27180,7 +27180,7 @@ VOICE_LIST = [
         voice.TtsVoice_v3(
             name='Xuan Toan (miền Nam)',
             voice_key={'voice_id': 'fci_xuantoan'},
-            options={'speed': {'type': 'number', 'min': 0.25, 'max': 4.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
+            options={'speed': {'type': 'number', 'min': 0.5, 'max': 2.0, 'default': 1.0}, 'format': {'type': 'list', 'values': ['mp3', 'ogg_opus'], 'default': 'mp3'}},
             service='FptAi',
             gender=constants.Gender.Male,
             audio_languages=[
